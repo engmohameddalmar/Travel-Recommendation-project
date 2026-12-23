@@ -1,68 +1,124 @@
 
-// Add a new recommendation
-function addRecommendation() {
-
-    // Get the recommendation message
-    let recommendation = document.getElementById(
-        "new_recommendation"
-    ).value.trim();
-
-    // Get the optional name
-    let name = document.getElementById(
-        "recommendation_name"
-    ).value.trim();
-
-    // Check that the recommendation is not empty
-    if (recommendation === "") {
-        alert("Please enter a recommendation.");
-        return;
-    }
-
-    // Create a new recommendation element
-    let newRecommendation = document.createElement("div");
-
-    // Add the recommendation class
-    newRecommendation.className = "recommendation";
-
-    // Create recommendation text safely
-    let quoteStart = document.createElement("span");
-    quoteStart.textContent = "“";
-
-    let quoteEnd = document.createElement("span");
-    quoteEnd.textContent = "”";
-
-    newRecommendation.appendChild(quoteStart);
-
-    newRecommendation.appendChild(
-        document.createTextNode(
-            recommendation + (name ? " — " + name : "")
-        )
-    );
-
-    newRecommendation.appendChild(quoteEnd);
-
-    // Add the new recommendation to the page
-    document.getElementById("all_recommendations")
-        .appendChild(newRecommendation);
-
-    // Clear the form
-    document.getElementById("new_recommendation").value = "";
-    document.getElementById("recommendation_name").value = "";
-
-    // Show popup only after successful submission
-    showPopup(true);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f8;
+}
 
-// Show or close the success popup
-function showPopup(show) {
+.navbar {
+    background: #064e3b;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-    let popup = document.getElementById("popup");
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
 
-    if (show === true) {
-        popup.style.display = "block";
-    } else {
-        popup.style.display = "none";
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+
+.search-box input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #10b981;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #059669;
+}
+
+.hero {
+    background: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.results {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #064e3b;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.message {
+    text-align: center;
+    grid-column: 1 / -1;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
     }
 
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
 }
