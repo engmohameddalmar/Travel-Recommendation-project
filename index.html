@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,32 +8,52 @@
 </head>
 <body>
 
+    <!-- Navigation Bar -->
     <nav class="navbar">
-        <h2>Travel Recommendation</h2>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-
-        <div class="search-box">
-            <input type="text" id="searchInput"
-                   placeholder="Search beach, temple, country...">
-            <button onclick="searchRecommendations()">Search</button>
-            <button onclick="clearSearch()">Clear</button>
+        <div class="logo">
+            Travel Recommendation
         </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search beach, temple, country..."
+            >
+
+            <button onclick="searchRecommendations()">
+                Search
+            </button>
+
+            <button onclick="clearSearch()">
+                Clear
+            </button>
+
+        </div>
+
     </nav>
 
-    <header class="hero">
-        <h1>Explore Your Dream Destination</h1>
-        <p>Discover beautiful destinations around the world.</p>
-    </header>
-
+    <!-- Main Content -->
     <main>
+        <section class="hero">
+            <h1>Explore the World</h1>
+            <p>Discover beautiful destinations and travel recommendations.</p>
+        </section>
+
+        <!-- Search Results -->
         <div id="results" class="results"></div>
     </main>
 
     <script src="script.js"></script>
+
 </body>
 </html>
