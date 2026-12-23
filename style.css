@@ -1,0 +1,311 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+/* Navigation */
+#home {
+    background-color: #7600bc;
+    padding: 20px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile_name {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.contact_info {
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.contact_info img {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+.topmenu {
+    display: flex;
+    gap: 35px;
+}
+
+.topmenu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* Required navigation hover effect */
+.topmenu a:hover {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* About Me */
+.container {
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    margin: 10px;
+}
+
+.profile_image img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+.about-me {
+    margin-left: 50px;
+}
+
+.about-me h1 {
+    color: #7600bc;
+    font-size: 40px;
+}
+
+.about-me p {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Section Headings */
+h2 {
+    color: #7600bc;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Skills */
+#skills {
+    margin: 10px;
+    padding: 30px;
+}
+
+.all_skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.skill {
+    border: 1px solid gray;
+    border-radius: 8px;
+    width: 180px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.skill img {
+    width: 50px;
+    height: 50px;
+}
+
+.skill h3 {
+    font-size: 17px;
+}
+
+.skill p {
+    font-size: 14px;
+}
+
+/* Projects */
+.projects {
+    margin: 10px;
+    padding: 30px;
+}
+
+.project-card {
+    margin: 20px 30px;
+    padding: 10px;
+}
+
+.project-card h3 {
+    font-size: 19px;
+}
+
+.project-card li {
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.projects hr {
+    width: 80%;
+    margin: 20px auto;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+
+/* Recommendations */
+#recommendations {
+    margin: 10px;
+    padding: 30px;
+}
+
+.all_recommendations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.recommendation {
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    padding: 20px;
+    width: 260px;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.recommendation span {
+    color: #7600bc;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Recommendation Form */
+#contact {
+    padding: 40px;
+    margin: 10px;
+}
+
+.flex_center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+fieldset {
+    width: 450px;
+    border: none;
+}
+
+.introduction {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+#recommend_btn {
+    background-color: white;
+    color: #7600bc;
+    border: 1px solid #7600bc;
+    border-radius: 5px;
+    padding: 10px 40px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#recommend_btn:hover {
+    background-color: #7600bc;
+    color: white;
+}
+
+/* Home Icon */
+.iconbutton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #7600bc;
+    border-radius: 50%;
+    padding: 12px;
+}
+
+.iconbutton img {
+    width: 25px;
+    height: 25px;
+    filter: invert(1);
+}
+
+/* Success Popup */
+.popup {
+    position: fixed;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border: 2px solid #7600bc;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.popup img {
+    width: 50px;
+}
+
+.popup h3 {
+    color: #7600bc;
+}
+
+.popup button {
+    background-color: #7600bc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #home {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .topmenu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-me {
+        margin-left: 0;
+    }
+
+    .all_skills {
+        justify-content: center;
+    }
+
+    .all_recommendations {
+        flex-direction: column;
+        align-items: center;
+    }
+}
